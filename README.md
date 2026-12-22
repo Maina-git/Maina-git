@@ -67,7 +67,8 @@
 
 **Deployment and hosting**
 <p>
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare" />
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare" height="48" alt="Vercel, Netlify, Cloudflare" />
+  <img src="https://cdn.simpleicons.org/hostinger/673DE6" width="48" height="48" alt="Hostinger" />
 </p>
 
 **DevOps (learning)**
