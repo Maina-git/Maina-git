@@ -65,6 +65,11 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/scikitlearn/scikitlearn-original.svg" height="48" alt="scikit-learn" />
 </p>
 
+**Deployment and hosting**
+<p>
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare" />
+</p>
+
 **DevOps (learning)**
 <p>
   <img src="https://skillicons.dev/icons?i=docker,kubernetes,git,github,githubactions,linux,nginx,bash" />
