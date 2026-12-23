@@ -51,7 +51,8 @@
 
 **Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap,sass,redux,wordpress,figma" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,angular,tailwind,bootstrap,sass,redux,wordpress,figma" height="48" alt="Frontend tools" />
+  <img src="https://cdn.simpleicons.org/framer/0055FF" width="48" height="48" alt="Framer" />
 </p>
 
 **Backend and databases**
